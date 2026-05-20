@@ -18,3 +18,4 @@ The purpose of this dashboard is to analyze employee attrition, workforce trends
 - Dynamic filtering and visualization
 # Conclusion
 The dashboard provides valuable HR insights that can help improve employee retention and workforce planning.
+Snapshots/ Demos https://github.com/PoojaMishra440/HR-Analytics-Dashboard-Power-BI/blob/main/Screenshot%202026-05-20%20134045.png
